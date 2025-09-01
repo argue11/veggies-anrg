@@ -1,0 +1,10 @@
+1 Potato
+2 Cucumber
+3 Quali flower
+4 Tomato
+5 Cabage
+6 Onion
+7 Chilly
+8 Letuce
+9 Okhra
+10 Bringal
